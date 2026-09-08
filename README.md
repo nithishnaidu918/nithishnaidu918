@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi there 👋, I'm Lakshmi Naga Nithish
 
-<!--
-**nithishnaidu918/nithishnaidu918** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Engineer in Progress** | **Deep Learning Enthusiast** | **LLM Builder**
 
-Here are some ideas to get you started:
+ **Focus:** Artificial Intelligence |  Machine Learning | Deep Learning | Generative AI | LLMs | NLP
+ **Building:** GPT-style Transformer models from scratch and real-time AI applications
+ **Languages:** Python | SQL
+ **AI/ML:** PyTorch | Hugging Face | Scikit-learn | XGBoost | NLTK
+ **Cloud & Backend:** AWS | Flask | REST APIs | WebRTC | WebSockets
+ **Tools:** Git | GitHub | Jupyter | VS Code
+ **Achievement:** 3rd Place — Prajwalan 2K26 Hackathon
+ **Goal:** Become a production-focused AI Engineer and build intelligent systems that solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+> **From understanding how models work to building them from scratch — and taking AI from prototype to production.**
