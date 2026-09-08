@@ -2,8 +2,8 @@
 
 **AI Engineer in Progress** | **Deep Learning Enthusiast** | **LLM Builder**
 
- **Focus:** Artificial Intelligence |  Machine Learning | Deep Learning | Generative AI | LLMs | NLP
- **Building:** GPT-style Transformer models from scratch and real-time AI applications
+ * **Focus:** Artificial Intelligence |  Machine Learning | Deep Learning | Generative AI | LLMs | NLP
+ * **Building:** GPT-style Transformer models from scratch and real-time AI applications
  **Languages:** Python | SQL
  **AI/ML:** PyTorch | Hugging Face | Scikit-learn | XGBoost | NLTK
  **Cloud & Backend:** AWS | Flask | REST APIs | WebRTC | WebSockets
