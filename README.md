@@ -3,7 +3,7 @@
 **AI Engineer | B.Tech AI/ML (2027)**
 
 ## About me
-Final-year AI/ML student passionate about building intelligent applications with LLMs, RAG, multi-agent systems and AI evaluation.
+I'm a final-year B.Tech AI/ML student and aspiring AI Engineer. I build practical AI applications, from language models and RAG pipelines to autonomous multi-agent systems, with a focus on reliability and evaluation.
 
 ## Project experience
 - **[LLM-with-RAG](https://github.com/nithishnaidu918/LLM-with-RAG)** — Custom PyTorch Transformer, document Q&A with citations and image recognition.
@@ -12,7 +12,8 @@ Final-year AI/ML student passionate about building intelligent applications with
 - **[ConnectVee](https://github.com/nithishnaidu918/ConnectVee)** — AI-assisted video collaboration and sign-language accessibility prototype.
 
 ## Skills
-Python · SQL · PyTorch · LLMs · RAG · LangChain · LangGraph · MCP · FastAPI · Docker
+Python · SQL · Git · Machine Learning · Deep Learning · LLMs · AI Agents · Prompt Engineering · RAG · MCP · A2A · FastAPI · Agentic AI
 
-## Connect with me
-[Portfolio](https://nithish-portfolio-h136ouze9-nithish-c62b.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/nithish-naidu-81136735b)
+Explore my résumé, skills, projects and study blogs on my [Portfolio](https://nithish-portfolio-h136ouze9-nithish-c62b.vercel.app/).
+
+[LinkedIn](https://www.linkedin.com/in/nithish-naidu-81136735b)
