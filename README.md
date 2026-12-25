@@ -14,6 +14,6 @@ I'm a final-year B.Tech AI/ML student and aspiring AI Engineer. I build practica
 ## Skills
 Python · SQL · Git · Machine Learning · Deep Learning · LLMs · AI Agents · Prompt Engineering · RAG · MCP · A2A · FastAPI · Agentic AI
 
-Explore my résumé, skills, projects and study blogs on my [Portfolio](https://nithish-portfolio-h136ouze9-nithish-c62b.vercel.app/).
-
+Explore my resume, skills, projects and study blogs on my 
+[Portfolio](https://nithish-portfolio-h136ouze9-nithish-c62b.vercel.app/).
 [LinkedIn](https://www.linkedin.com/in/nithish-naidu-81136735b)
