@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 272" role="img" aria-labelledby="title desc">
+  <title id="title">Nithish — AI Engineer</title>
+  <desc id="desc">An indigo and cyan portrait banner with a three-dimensional AI processor, neural network nodes and circuit traces.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070D22"/><stop offset=".53" stop-color="#14214B"/><stop offset="1" stop-color="#351C63"/></linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5DEEFF"/><stop offset=".55" stop-color="#8B78FF"/><stop offset="1" stop-color="#F66EB7"/></linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#BAF9FF"/><stop offset=".45" stop-color="#64A7FF"/><stop offset="1" stop-color="#6B46DC"/></linearGradient>
+    <linearGradient id="left" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#3C88FF"/><stop offset="1" stop-color="#182E7A"/></linearGradient>
+    <linearGradient id="right" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#C975FF"/><stop offset="1" stop-color="#4E2AB3"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#78CFFF" stop-opacity=".34"/><stop offset="1" stop-color="#78CFFF" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#ACB8FF" stroke-opacity=".07"/></pattern>
+    <filter id="shadow" x="-50%" y="-60%" width="200%" height="230%"><feGaussianBlur stdDeviation="12"/></filter>
+    <clipPath id="clip"><rect width="1000" height="272" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1000" height="272" fill="url(#bg)"/>
+    <rect width="1000" height="272" fill="url(#grid)"/>
+    <ellipse cx="786" cy="137" rx="267" ry="194" fill="url(#glow)"/>
+    <path d="M0 0H1000V3H0Z" fill="url(#edge)"/>
+    <path d="M492 0L553 272M1000 38L925 272" fill="none" stroke="#8B82FF" opacity=".14"/>
+    <g font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Arial, sans-serif">
+      <rect x="43" y="35" width="215" height="27" rx="13.5" fill="#172C50" stroke="#5DEEFF" stroke-opacity=".55"/>
+      <circle cx="58" cy="48.5" r="4" fill="#4FF5C4"/>
+      <text x="72" y="53" fill="#B8E6FF" font-size="12" font-weight="700" letter-spacing="1.4">B.TECH AI/ML · 2027</text>
+      <text x="41" y="127" fill="#F8FAFF" font-size="64" font-weight="850" letter-spacing="2">NITHISH</text>
+      <text x="44" y="169" fill="#79E5FF" font-size="31" font-weight="750" letter-spacing="3.4">AI ENGINEER</text>
+      <text x="45" y="202" fill="#CDDAF7" font-size="16" font-weight="500">Language models · RAG · Agentic AI</text>
+      <rect x="45" y="222" width="60" height="4" rx="2" fill="#4FE9EF"/>
+      <rect x="110" y="222" width="33" height="4" rx="2" fill="#A89BFF"/>
+      <rect x="148" y="222" width="17" height="4" rx="2" fill="#F88BC3"/>
+    </g>
+    <!-- Neural network, layered in perspective -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M560 68H605L644 101H670M555 193H616L651 166H686M914 64H868L849 91M944 206H901L861 176M715 24V51M830 219V250" stroke="#76E6FF" stroke-width="2" opacity=".58"/>
+      <path d="M575 114L607 145L575 175M607 145L646 113M607 145L652 180M883 117L921 145L883 176M921 145L956 115M921 145L956 175" stroke="#AA98FF" stroke-width="1.8" opacity=".65"/>
+      <ellipse cx="768" cy="143" rx="164" ry="92" transform="rotate(-19 768 143)" stroke="#87C1FF" stroke-width="1" stroke-dasharray="6 8" opacity=".5"/>
+      <ellipse cx="768" cy="143" rx="147" ry="66" transform="rotate(21 768 143)" stroke="#EAA7FD" stroke-width="1" stroke-dasharray="4 8" opacity=".55"/>
+    </g>
+    <g fill="#8DEBFF" stroke="#F4FAFF" stroke-width=".6">
+      <circle cx="560" cy="68" r="5"/><circle cx="555" cy="193" r="4"/><circle cx="575" cy="114" r="4"/><circle cx="575" cy="175" r="4"/><circle cx="607" cy="145" r="6"/>
+      <circle cx="914" cy="64" r="5"/><circle cx="944" cy="206" r="5"/><circle cx="921" cy="145" r="6"/><circle cx="956" cy="115" r="4"/><circle cx="956" cy="175" r="4"/>
+    </g>
+    <g fill="#E18CFF"><circle cx="715" cy="24" r="4"/><circle cx="830" cy="250" r="4"/><circle cx="646" cy="113" r="3"/><circle cx="652" cy="180" r="3"/><circle cx="883" cy="117" r="3"/><circle cx="883" cy="176" r="3"/></g>
+    <!-- Isometric processor with raised layers -->
+    <ellipse cx="766" cy="220" rx="108" ry="18" fill="#000817" opacity=".75" filter="url(#shadow)"/>
+    <path d="M660 165L765 113L870 165L765 218Z" fill="#294C92" stroke="#7DC6F7" stroke-width="1.7"/>
+    <path d="M660 165V181L765 235V218Z" fill="#142C6E" stroke="#536FCE"/>
+    <path d="M765 218L870 165V181L765 235Z" fill="#351C82" stroke="#7B66D9"/>
+    <g stroke="#8AE6F8" stroke-width="2.5" stroke-linecap="round" opacity=".8">
+      <path d="M665 171L646 181M685 182L666 192M706 193L687 203M727 204L708 214M748 214L729 224"/>
+      <path d="M865 172L884 182M845 182L864 192M824 193L843 203M803 203L822 213M782 214L801 224"/>
+    </g>
+    <path d="M680 109L765 65L850 109L765 154Z" fill="url(#top)" stroke="#C1F8FF" stroke-width="2"/>
+    <path d="M680 109V167L765 211V154Z" fill="url(#left)" stroke="#92D5FF" stroke-width="1.8"/>
+    <path d="M765 154L850 109V167L765 211Z" fill="url(#right)" stroke="#C49BFF" stroke-width="1.8"/>
+    <path d="M700 109L765 75L830 109L765 143Z" fill="#142D69" fill-opacity=".60" stroke="#C4F2FF" stroke-opacity=".75"/>
+    <path d="M721 109L765 85L809 109L765 133Z" fill="#244E9E" stroke="#DAFAFF" opacity=".9"/>
+    <path d="M697 147L751 175M697 156L751 184M780 175L833 147M780 184L833 156" stroke="#C5E8FF" stroke-linecap="round" opacity=".55"/>
+    <g fill="#DFFBFF"><circle cx="697" cy="147" r="2.6"/><circle cx="751" cy="184" r="2.6"/><circle cx="780" cy="175" r="2.6"/><circle cx="833" cy="156" r="2.6"/></g>
+    <text x="765" y="114" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="24" font-weight="800" letter-spacing="2">AI</text>
+    <path d="M875 43h24m-12-12v24M628 227h20m-10-10v20" stroke="#D8AEFF" stroke-width="1.5" opacity=".7"/>
+  </g>
+  <rect x=".75" y=".75" width="998.5" height="270.5" rx="18" fill="none" stroke="url(#edge)" stroke-opacity=".68" stroke-width="1.5"/>
+</svg>
