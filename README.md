@@ -4,7 +4,7 @@
 
 I'm a final-year B.Tech AI/ML student and aspiring AI Engineer. I build practical language models, RAG applications and autonomous AI agents, with a focus on reliability and evaluation.
 
-**[Portfolio & résumé](https://nithish-portfolio-h136ouze9-nithish-c62b.vercel.app/)** · **[LinkedIn](https://www.linkedin.com/in/nithish-naidu-81136735b)**
+**[Portfolio & resume](https://nithish-portfolio-h136ouze9-nithish-c62b.vercel.app/)** · **[LinkedIn](https://www.linkedin.com/in/nithish-naidu-81136735b)**
 
 ## Project experience
 
@@ -23,4 +23,4 @@ I'm a final-year B.Tech AI/ML student and aspiring AI Engineer. I build practica
 **🟣 AI & learning:** Machine Learning · Deep Learning · LLMs · Prompt Engineering  
 **🟢 Agentic AI:** AI Agents · RAG · MCP · A2A · Agentic AI
 
-Explore my résumé, projects, skills and study blogs on my [portfolio](https://nithish-portfolio-h136ouze9-nithish-c62b.vercel.app/).
+Explore my resume, projects, skills and study blogs on my [portfolio](https://nithish-portfolio-h136ouze9-nithish-c62b.vercel.app/).
