@@ -1,14 +1,18 @@
-![Nithish | AI Engineer | B.Tech AI/ML 2027](./assets/ai-engineer-banner.svg)
+<div align="center">
+
+![Nithish | AI Engineer | Animated neural network](./assets/neural-signal-banner.svg)
+
+**[Portfolio & résumé](https://nithish-portfolio-snowy.vercel.app/)** &nbsp; · &nbsp; **[LinkedIn](https://www.linkedin.com/in/nithish-naidu-81136735b)**
+
+</div>
 
 ## About me
 
-I'm a final-year B.Tech AI/ML student and aspiring AI Engineer. I build practical language models, RAG applications and autonomous AI agents, with a focus on reliability and evaluation.
-
-**[Portfolio & resume](https://nithish-portfolio-h136ouze9-nithish-c62b.vercel.app/)** · **[LinkedIn](https://www.linkedin.com/in/nithish-naidu-81136735b)**
+I'm a final-year B.Tech AI/ML student building language models, grounded RAG applications and self-improving multi-agent systems. My focus is making intelligent systems useful, reliable and measurable.
 
 ## Project experience
 
-| Project | Focus |
+| Project | What I built |
 | :--- | :--- |
 | [LLM-with-RAG](https://github.com/nithishnaidu918/LLM-with-RAG) | PyTorch Transformer, document Q&A and vision |
 | [Self-Improving Multi-Agent Intelligence System](https://github.com/nithishnaidu918/Self-Improving-Multi-Agent-Intelligence-System) | Agent orchestration, memory, feedback and evaluation |
@@ -17,10 +21,12 @@ I'm a final-year B.Tech AI/ML student and aspiring AI Engineer. I build practica
 | [ConnectVee](https://github.com/nithishnaidu918/ConnectVee) | AI-assisted collaboration and sign-language accessibility |
 | [nano-GPT](https://github.com/nithishnaidu918/nano-GPT) | Lightweight language model experimentation |
 
-## Skills
+## Technical skills
 
-**🔹 Programming & tools:** Python · SQL · Git · FastAPI  
-**🟣 AI & learning:** Machine Learning · Deep Learning · LLMs · Prompt Engineering  
-**🟢 Agentic AI:** AI Agents · RAG · MCP · A2A · Agentic AI
+| | |
+| :--- | :--- |
+| **Core** | `Python` · `SQL` · `Git` · `FastAPI` |
+| **Intelligence** | `ML` · `DL` · `LLMs` · `Prompt Engineering` |
+| **Agentic systems** | `AI Agents` · `RAG` · `MCP` · `A2A` · `Agentic AI` |
 
-Explore my resume, projects, skills and study blogs on my [portfolio](https://nithish-portfolio-h136ouze9-nithish-c62b.vercel.app/).
+Explore my résumé, skills, projects and technical learning blogs on my [portfolio](https://nithish-portfolio-snowy.vercel.app/).
