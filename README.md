@@ -2,7 +2,7 @@
 
 ![Nithish | AI Engineer | Animated neural network](./assets/neural-signal-banner.svg)
 
-**[Portfolio & résumé](https://nithish-portfolio-snowy.vercel.app/)** &nbsp; · &nbsp; **[LinkedIn](https://www.linkedin.com/in/nithish-naidu-81136735b)**
+**[Portfolio & resume](https://nithish-portfolio-snowy.vercel.app/)** &nbsp; · &nbsp; **[LinkedIn](https://www.linkedin.com/in/nithish-naidu-81136735b)**
 
 </div>
 
@@ -29,4 +29,4 @@ I'm a final-year B.Tech AI/ML student building language models, grounded RAG app
 | **Intelligence** | `ML` · `DL` · `LLMs` · `Prompt Engineering` |
 | **Agentic systems** | `AI Agents` · `RAG` · `MCP` · `A2A` · `Agentic AI` |
 
-Explore my résumé, skills, projects and technical learning blogs on my [portfolio](https://nithish-portfolio-snowy.vercel.app/).
+Explore my resume, skills, projects and technical learning blogs on my [portfolio](https://nithish-portfolio-snowy.vercel.app/).
